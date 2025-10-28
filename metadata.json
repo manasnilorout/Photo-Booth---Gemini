@@ -1,0 +1,7 @@
+{
+  "name": "AI Photo Booth",
+  "description": "An application that lets users instantly capture a photo using their device’s camera, then presents a dynamic set of AI-generated editing options. Each time the app loads, it generates a fresh, creative selection of transformation ideas.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
